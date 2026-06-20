@@ -1,0 +1,13 @@
+flask
+streamlit
+transformers
+torch
+datasets
+pandas
+numpy
+nltk
+requests
+matplotlib
+reportlab
+scikit-learn
+accelerate
