@@ -20,6 +20,24 @@
 
 ✔ Streamlit Dashboard
 
+## Dataset
+
+This project uses the Fake News Detection dataset from Kaggle:
+
+**Dataset:** https://www.kaggle.com/datasets/bhavikjikadara/fake-news-detection
+
+### Dataset Setup
+
+1. Download the dataset from Kaggle.
+2. Rename or place the files as:
+
+```text
+data/
+├── Fake.csv
+└── True.csv
+```
+
+3. Ensure the files are available before training the model.
 ## Install
 
 ```bash
